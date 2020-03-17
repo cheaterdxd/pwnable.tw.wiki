@@ -9,4 +9,4 @@
 >- seethefile
 >- Deathnote
 >- Spirited Away
->- Baby stack
+>- [Baby stack](https://github.com/cheaterdxd/pwnable.tw/wiki/Baby-stack-write-up)
